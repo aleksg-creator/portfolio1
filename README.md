@@ -1,6 +1,6 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm Aleks German 👋
 
-**(Your major) student · Future data analyst**
+**Finance student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
 (Your photo goes here.)
@@ -9,18 +9,18 @@
 
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
 (Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
-
+I am a senior at the University of Delaware studying finance with a concentration in Fintech. I hope to work as a financial advisor after graduating college.
 ## My skills
 
 <!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
 
 | Skill | My level (1–5) |
 | --- | --- |
-| Excel | 3 |
-| Python | 1 |
+| Excel | 4 |
+| Python | 4 |
 | Data visualization | 2 |
-| Machine learning | 1 |
-| Presenting to a team | 3 |
+| Machine learning | 3 |
+| Presenting to a team | 5 |
 
 ## My projects
 
