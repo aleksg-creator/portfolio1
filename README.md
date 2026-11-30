@@ -30,4 +30,5 @@ I am a senior at the University of Delaware studying finance with a concentratio
 
 ## Contact
 
-- LinkedIn: (paste your LinkedIn link here, or delete this line)
+- LinkedIn: www.linkedin.com/in/aleksgerman
+
