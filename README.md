@@ -4,6 +4,7 @@
 
 <!-- Mission 3: put your photo on the line below. -->
 (Your photo goes here.)
+<img width="200"  alt="Screenshot 2026-11-18 124454" src="https://github.com/user-attachments/assets/df7707f5-749b-4a51-abe0-dfaffe170ce3" />
 
 ## About me
 
